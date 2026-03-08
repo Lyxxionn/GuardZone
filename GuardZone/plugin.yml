@@ -1,0 +1,16 @@
+name: GuardZone
+main: me.lyxxion.guardzone.Main
+version: 1.0.0
+api: ["2.0.0"]
+author: Lyxxion
+description: Guard zone management
+commands:
+  guardzone:
+    description: Manage guard regions
+    usage: /guardzone <pos1|pos2|create|list|delete|bypass>
+    permission: guardzone.command
+permissions:
+  guardzone.command:
+    default: true
+  guardzone.perm:
+    default: false
